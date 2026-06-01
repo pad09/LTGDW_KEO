@@ -1,14 +1,16 @@
 var giohang = JSON.parse(localStorage.getItem('luugiohang')) || [];
 
 function addCart(x) {
-    let ten = x.parentElement.children[0].innerText;
+    let ten = x.closest(".card-body")
+    .querySelector(".card-title").innerText;
     console.log(ten);
 
-    let hinh = x.parentElement.parentElement.children[0].src;
-    console.log(hinh);
+    let hinh = x.closest(".card")
+    .querySelector("img").src;    console.log(hinh);
 
-    let gia = x.parentElement.children[1].innerText;
-    console.log(gia);
+    let gia = x.closest(".card-body")
+    .querySelector(".card-text").innerText;
+        console.log(gia);
 
     let soluong = 1;
     console.log(soluong);
@@ -92,7 +94,7 @@ function viewcart() {
 
         kq += `
         <tr>
-        <td>1</td>
+        <td>${i+1}</td>
         <td class="text-start fw-bold">${giohang[i].ten}</td>
         <td><img src="${giohang[i].hinh}" class="rounded border shadow-sm" style="width:100px"></td>
         <td>${giohang[i].gia}</td>

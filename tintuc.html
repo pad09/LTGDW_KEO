@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tin Tức | Thế Giới Kẹo Ngọt</title>
+    <title>Tin Tức </title>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -54,8 +54,33 @@
         .nav-link:hover {
             color: #ff8fab !important;
         }
+        .form-control {
+            border: 2px solid #a2d2ff !important;
+            border-radius: 50px !important;
+            padding: 10px 18px;
+            box-shadow: none !important;
+            transition: 0.3s;
+        }
+
+        .form-control:focus {
+            border-color: #ff8fab !important;
+            box-shadow: 0 0 10px rgba(255, 143, 171, 0.3) !important;
+        }
 
         /* Nút tìm kiếm và các nút chung */
+        .btn-candy {
+            background-color: #ff8fab !important;
+            color: white !important;
+            border: none !important;
+            border-radius: 50px !important;
+        }
+        .btn-candy:hover {
+            background-color: #fb6f92 !important;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 143, 171, 0.4);
+        }
+
+       
         .btn-candy {
             background-color: #ff8fab !important;
             color: white !important;
@@ -233,10 +258,11 @@
                         <li class="nav-item"><a class="nav-link" href="giohang.html">Giỏ Hàng</a></li>
 
                     </ul>
-                    <form class="d-flex">
+                    <form class="d-flex align-items-center">
                         <input class="form-control me-2 border-info rounded-pill" type="text"
-                            placeholder="Tìm kẹo ngon...">
-                        <button class="btn btn-candy" type="button">Tìm</button>
+                            placeholder="Tìm kẹo ngon..." style="width: 200px; height: calc(1.5em + .75rem + 2px);">
+                        <button class="btn btn-candy" type="button"
+                            style="height: calc(1.5em + .75rem + 2px); padding: 0 15px; white-space: nowrap;">Tìm</button>
                     </form>
                 </div>
             </div>

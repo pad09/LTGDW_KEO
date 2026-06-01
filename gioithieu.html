@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Giới Thiệu | Thế Giới Kẹo Ngọt</title>
+    <title>Giới Thiệu</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
@@ -171,11 +171,28 @@
         footer a:hover {
             color: #ffffff;
         }
+
         .btn-candy {
             background-color: #ff8fab !important;
             color: white !important;
             border: none !important;
             border-radius: 50px !important;
+        }
+
+        .btn-xemct {
+            background: #ff8fab;
+            border: none;
+            border-radius: 50px;
+            color: white;
+            padding: 10px 25px;
+            font-family: 'Itim', cursive;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        .btn-xemct:hover {
+            background: #ffb6c1;
+            transform: scale(1.05);
         }
     </style>
 </head>
@@ -198,7 +215,7 @@
     <header class="container-fluid frame-header">
         <div class="container">
             <div class="row align-items-center">
-                
+
                 <div class="col-6 col-md-4">
                     <i class="fas fa-phone-alt me-2"></i> HOTLINE: 0912345678
                 </div>
@@ -214,30 +231,30 @@
         </div>
     </header>
 
-        <div class="container">
-            <nav class="navbar navbar-expand-sm navbar-light mt-2">
-                <div class="container-fluid">
-                    <a class="navbar-brand" href="#">🍬 KẸO NGỌT</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="collapse navbar-collapse" id="mynavbar">
-                        <ul class="navbar-nav me-auto">
-                            <li class="nav-item"><a class="nav-link" href="index.html">Trang Chủ</a></li>
-                            <li class="nav-item"><a class="nav-link" href="gioithieu.html">Giới Thiệu</a></li>
-                            <li class="nav-item"><a class="nav-link" href="tintuc.html">Tin Tức</a></li>
-                            <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên Hệ</a></li>
-                            <li class="nav-item"><a class="nav-link" href="giohang.html">Giỏ Hàng</a></li>
+    <div class="container">
+        <nav class="navbar navbar-expand-sm navbar-light mt-2">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">🍬 KẸO NGỌT</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mynavbar">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Trang Chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gioithieu.html">Giới Thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="tintuc.html">Tin Tức</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên Hệ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="giohang.html">Giỏ Hàng</a></li>
 
-                        </ul>
-                        <form class="d-flex">
-                            <input class="form-control me-2 border-info rounded-pill" type="text"
-                                placeholder="Tìm kẹo ngon...">
-                            <button class="btn btn-candy" type="button">Tìm</button>
-                        </form>
-                    </div>
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2 border-info rounded-pill" type="text"
+                            placeholder="Tìm kẹo ngon...">
+                        <button class="btn btn-candy" type="button">Tìm</button>
+                    </form>
                 </div>
-            </nav>
+            </div>
+        </nav>
 
         <div class="about-candy text-center py-5">
             <h2 class="display-5">Khám Phá Thế Giới Kẹo Ngọt</h2>
@@ -251,7 +268,9 @@
                 <div class="highlight-box">🌈 Hương vị độc đáo</div>
                 <div class="highlight-box">💖 Ngọt ngào</div>
             </div>
-            <button id="btn" class="btn btn-success">Xem Chi tiết</button>
+            <button id="btn" class="btn-xemct">
+                Xem Chi Tiết
+            </button>
         </div>
 
         <div class="text-center">
@@ -265,9 +284,8 @@
                     Chào mừng bạn đến với <b>KẸO NGỌT</b>
                 </p>
                 <div class="row">
-                    <iframe width="560" height="315"
-                        src="https://www.youtube.com/embed/WKPAgb6HoeE?si=lRSbgdC5oqXcFfPH" title="YouTube video player"
-                        frameborder="0"
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/WKPAgb6HoeE?si=lRSbgdC5oqXcFfPH"
+                        title="YouTube video player" frameborder="0"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -301,59 +319,59 @@
                 </div>
             </div>
         </div>
-</div>
-        <footer>
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6 mb-4">
-                        <h3 class="fw-bold">Thế Giới Kẹo Ngọt🍬</h3>
-                        <p>Ngọt ngào từng viên kẹo - Kết nối triệu niềm vui.</p>
-                        <p>📍 Địa chỉ: TP. Hồ Chí Minh, Việt Nam</p>
-                        <p>📞 0123 456 789</p>
-                        <p><i class="fas fa-envelope"></i> Email: lienhe@keongot.vn</p>
-                    </div>
-                    <div class="col-md-6">
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.4241674197637!2d106.697662!3d10.775843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDQ2JzMzLjAiTiAxMDbCsDQxJzUxLjYiRQ!5e0!3m2!1svi!2svn!4v1648123456789!5m2!1svi!2svn"
-                            allowfullscreen="" loading="lazy"></iframe>
-                    </div>
+    </div>
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <h3 class="fw-bold">Thế Giới Kẹo Ngọt🍬</h3>
+                    <p>Ngọt ngào từng viên kẹo - Kết nối triệu niềm vui.</p>
+                    <p>📍 Địa chỉ: TP. Hồ Chí Minh, Việt Nam</p>
+                    <p>📞 0123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> Email: lienhe@keongot.vn</p>
                 </div>
-                <hr style="background-color: #ffffff;">
-                <p class="text-center mb-0 small opacity-75">© 2026 Thế Giới Kẹo Ngọt</p>
+                <div class="col-md-6">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.4241674197637!2d106.697662!3d10.775843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDQ2JzMzLjAiTiAxMDbCsDQxJzUxLjYiRQ!5e0!3m2!1svi!2svn!4v1648123456789!5m2!1svi!2svn"
+                        allowfullscreen="" loading="lazy"></iframe>
+                </div>
             </div>
-        </footer>
+            <hr style="background-color: #ffffff;">
+            <p class="text-center mb-0 small opacity-75">© 2026 Thế Giới Kẹo Ngọt</p>
+        </div>
+    </footer>
 
-        <script>
-            $(document).ready(function () {
-                // Nút hiện chi tiết
-                $("#btn").click(function () {
-                    $("#chitiet").slideToggle();
-                });
-
-                // Hiện/Ẩn form Login
-                $("#btn-login").click(function () {
-                    $("#login").fadeIn();
-                });
-
-                $(".close").click(function () {
-                    $("#login").fadeOut();
-                });
-
-                // Xử lý submit form
-                $("#login").on("submit", function (e) {
-                    e.preventDefault();
-                    let user = $("#user").val();
-                    let pass = $("#password").val();
-
-                    if (user === "admin" && pass === "1234") {
-                        alert("Đăng nhập thành công!");
-                        $("#login").fadeOut();
-                    } else {
-                        alert("Sai tài khoản hoặc mật khẩu!");
-                    }
-                });
+    <script>
+        $(document).ready(function () {
+            // Nút hiện chi tiết
+            $("#btn").click(function () {
+                $("#chitiet").slideToggle();
             });
-        </script>
+
+            // Hiện/Ẩn form Login
+            $("#btn-login").click(function () {
+                $("#login").fadeIn();
+            });
+
+            $(".close").click(function () {
+                $("#login").fadeOut();
+            });
+
+            // Xử lý submit form
+            $("#login").on("submit", function (e) {
+                e.preventDefault();
+                let user = $("#user").val();
+                let pass = $("#password").val();
+
+                if (user === "admin" && pass === "1234") {
+                    alert("Đăng nhập thành công!");
+                    $("#login").fadeOut();
+                } else {
+                    alert("Sai tài khoản hoặc mật khẩu!");
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>
